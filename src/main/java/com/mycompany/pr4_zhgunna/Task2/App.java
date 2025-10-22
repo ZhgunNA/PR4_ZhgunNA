@@ -7,7 +7,7 @@ package com.mycompany.pr4_zhgunna.Task2;
 
 /**
  *
- * @author Student 2
+ * @author ZhgunNA
  */
 public class App {
 
